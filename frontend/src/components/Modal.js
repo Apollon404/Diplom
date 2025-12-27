@@ -1,0 +1,5 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+export function Modal({ title, message, confirmText = "OK", cancelText = "Cancel", onConfirm, onCancel }) {
+    return (_jsx("div", { style: { position: "fixed", inset: 0, background: "rgba(0,0,0,0.4)", display: "flex", alignItems: "center", justifyContent: "center", zIndex: 1000 }, children: _jsxs("div", { style: { background: "#fff", borderRadius: 8, padding: 20, width: 480, maxWidth: "90%", boxShadow: "0 8px 24px rgba(0,0,0,0.2)" }, children: [title && _jsx("h3", { style: { marginTop: 0 }, children: title }), _jsx("div", { style: { margin: "12px 0" }, children: message }), _jsxs("div", { style: { display: "flex", justifyContent: "flex-end", gap: 8 }, children: [onCancel && (_jsx("button", { onClick: onCancel, style: { padding: "0.5rem 1rem" }, children: cancelText })), onConfirm && (_jsx("button", { onClick: onConfirm, style: { padding: "0.5rem 1rem", background: "#4f46e5", color: "#fff", border: "none", borderRadius: 4 }, children: confirmText }))] })] }) }));
+}
+export default Modal;
